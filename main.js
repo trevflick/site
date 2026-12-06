@@ -39,7 +39,7 @@ const config = {
 
 
   // text box above the scene do i have to extend it to do that?
-  // gonna start with 3, diploma, github, and resume
+  // gonna start with 3, diploma, github, and projects
 
 
 
@@ -219,26 +219,6 @@ const config = {
     this.cameras.main.height
     );
 
-    // Define the interactive area for the diploma itself
-    diploma.setInteractive(
-    new Phaser.Geom.Rectangle(interactiveX, interactiveY, interactiveWidth, interactiveHeight),
-    Phaser.Geom.Rectangle.Contains
-    );
-
-
-    // Add interaction
-    diploma.on('pointerdown', () => {
-    console.log('Diploma clicked!');
-    window.open('assets/Trevor_Flick_Resume.pdf', '_blank', 'noopener,noreferrer');
-    });
-    diploma.on('pointerover', () => {
-      //hoverSound.play(); 
-      tooltip.style.display = 'flex'; // Show the tooltip
-      tooltipText.innerText = 'click to view my resume!';
-      diploma.setTint(0x2AE130)});
-    diploma.on('pointerout', () => {
-      tooltip.style.display = 'none'; // Hide tooltip
-      diploma.clearTint()});
 
     
       
@@ -526,8 +506,7 @@ const config = {
   toDoList.on('pointerdown', () => {
   console.log('toDoList clicked');
   // open email
-  // trying to prevent bots from getting this, idk how effective though since my 
-  // resume is already on the site oh well
+  // trying to prevent bots from getting this, idk how effective though
   const email = 'me' + '@' + 'trevorflick.com';
   window.location.href = `mailto:${email}`;
   });

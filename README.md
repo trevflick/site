@@ -1,7 +1,7 @@
 # My Landing Page!
 
 Welcome to the repo for my website!  
-I made this to put my projects, skills, and resume together in one place.
+I made this to put my projects and skills together in one place.
 
 I'm exploring the intersections of art and technology, and creating an interactive portfolio seemed like a great place to start!
 
@@ -12,7 +12,7 @@ I'm exploring the intersections of art and technology, and creating an interacti
 - Fully animated sprites + scene built from scratch.
 - Sprite movement; walk around and get familiar with the place!
 - Clean/responsive design for (hopefully) easy navigation.
-- Includes my **[resume](https://trevorflick.com/assets/Trevor_Flick_Resume.pdf)** and links to projects I've worked on.  
+- Includes links to projects I've worked on.
 - Deployed with GitHub Pages using a custom domain.
 
 ## Live Site
@@ -25,7 +25,6 @@ root/
     ├── index.html # Main HTML structure  
     ├── styles.css # Custom styles  
     └── assets/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── resume.pdf  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── (all of the models).png  
 
 
